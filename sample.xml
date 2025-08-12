@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+    <item>
+        <handle>Signature-blend-body-massage-oil</handle>
+        <quantity>3</quantity>
+    </item>
+    <item>
+        <handle>red-sports-tee</handle>
+        <quantity>1</quantity>
+    </item>
+    <item>
+        <handle>Navy-sport-jacket</handle>
+        <quantity>2</quantity>
+    </item>
+    <item>
+        <handle>Zipped-jacket</handle>
+        <quantity>1</quantity>
+    </item>
+    <item>
+        <handle>blue-silk-tuxedo</handle>
+        <quantity>2</quantity>
+    </item>
+    <item>
+        <handle>Yellow-wool-jumper</handle>
+        <quantity>1</quantity>
+    </item>
+    <item>
+        <handle>xmas24-giftcard</handle>
+        <quantity>1</quantity>
+    </item>
+    <item>
+        <handle>Classic-varsity-top</handle>
+        <quantity>2</quantity>
+    </item>
+   
+</products>
+
